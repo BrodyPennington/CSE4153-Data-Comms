@@ -26,7 +26,6 @@ while True:
         #Send the content of the requested file to the client
         for i in range(0, len(outputdata)):
             connectionSocket.send(outputdata[i].encode())
-            connectionSocket.send("\r".encode())
         connectionSocket.close()
     except IOError:
         #Send response message for file not found
